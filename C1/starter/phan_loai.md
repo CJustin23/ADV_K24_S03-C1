@@ -8,10 +8,10 @@ Việc: thêm phần "Việc chưa giao" vào báo cáo tuần.
 
 | # | Thông tin Nam cần | Agent | Nguồn |
 |---|---|---|---|
-| 1 | Việc nào đang chưa có người phụ trách | | |
-| 2 | Nhóm có những ai | | |
-| 3 | Việc thế nào thì tính là quá hạn | | |
-| 4 | Báo cáo chung tính theo mấy giờ trong ngày | | |
+| 1 | Việc nào đang chưa có người phụ trách | Đọc được | `src/tasks.js:7` |
+| 2 | Nhóm có những ai | Đọc được | `src/team.js:1` |
+| 3 | Việc thế nào thì tính là quá hạn | Đọc được | `src/filters.js:9` |
+| 4 | Báo cáo chung tính theo mấy giờ trong ngày | Đọc được | `src/app.js:6` |
 | 5 | Bảng tính của chị Linh đọc những dòng nào của báo cáo | | |
 | 6 | Phần mới đặt ở đâu trong báo cáo | | |
 | 7 | Việc đã xong mà chưa có người thì có ghi vào phần mới không | | |
