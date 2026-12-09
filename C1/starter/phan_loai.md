@@ -12,7 +12,7 @@ Việc: thêm phần "Việc chưa giao" vào báo cáo tuần.
 | 2 | Nhóm có những ai | Đọc được | `src/team.js:1` |
 | 3 | Việc thế nào thì tính là quá hạn | Đọc được | `src/filters.js:9` |
 | 4 | Báo cáo chung tính theo mấy giờ trong ngày | Đọc được | `src/app.js:6` |
-| 5 | Bảng tính của chị Linh đọc những dòng nào của báo cáo | | |
-| 6 | Phần mới đặt ở đâu trong báo cáo | | |
-| 7 | Việc đã xong mà chưa có người thì có ghi vào phần mới không | | |
-| 8 | Chị Linh cần phần này để làm gì | | |
+| 5 | Bảng tính của chị Linh đọc những dòng nào của báo cáo | Phải hỏi | Bảng tính của chị hiện đang đọc những dòng nào của báo cáo tuần ạ? |
+| 6 | Phần mới đặt ở đâu trong báo cáo | Phải hỏi | Chị muốn đặt phần "Việc chưa giao" ở vị trí nào trong báo cáo ạ? |
+| 7 | Việc đã xong mà chưa có người thì có ghi vào phần mới không | Phải hỏi | Việc đã xong nhưng chưa có người phụ trách thì có ghi vào phần mới không ạ? |
+| 8 | Chị Linh cần phần này để làm gì | Phải hỏi | Chị cần thêm phần "Việc chưa giao" này để dùng vào việc gì ạ? |
